@@ -9,8 +9,6 @@ This repository contains my data science projects, where I apply statistical ana
 | Project | Description | Tools Used | Status |
 |---------|-------------|------------|--------|
 | [NSW Housing Analysis](./01-nsw-housing-analysis) | Exploratory analysis and modelling of housing/rental trends in NSW | Python, Pandas, Matplotlib, Scikit-learn | In Progress |
-| Coming soon | - | - | - |
-| Coming soon | - | - | - |
 
 ## Skills
 
