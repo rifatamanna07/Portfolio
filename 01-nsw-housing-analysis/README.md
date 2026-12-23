@@ -15,9 +15,6 @@ This project analyses housing and rental trends in New South Wales (NSW), Austra
 
 ## Tools Used
 - Python
-- Pandas
-- Matplotlib / Seaborn
-- Scikit-learn
 
 ## Project Status
 In Progress
