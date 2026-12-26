@@ -22,7 +22,4 @@ This project analyses residential property sales data in New South Wales (NSW), 
 ```bash
 pip install -r requirements.txt
 
-## Author
-Rifa Tamanna  
-Master’s Student in Mathematical Sciences (Data Science)  
-University of Wollongong
+
