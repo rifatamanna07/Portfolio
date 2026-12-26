@@ -21,5 +21,3 @@ This project analyses residential property sales data in New South Wales (NSW), 
 ### 1. Install required packages
 ```bash
 pip install -r requirements.txt
-
-
